@@ -1,1 +1,1 @@
-Welcome to the Lucy wiki!
+Get help with Lucy here!
