@@ -54,3 +54,7 @@ There are 5 required inputs in Lucy, these are inputs that cannot be removed and
 5. Image
 
 Name, Email, and Password are only shown to users who have not signed in, or are not logged in.  The Image input can be disabled globally by disabling Image Uploading in Settings.
+
+### Image Input ###
+
+The Image input can be disabled by disabling image upload globally in Lucy Settings.  Files are stored in `lucy-content/uploads` so the PHP process does need write permission to that directory.
