@@ -2,12 +2,18 @@ Setting up lucy is a breeze with our automated setup script.  However, you can m
 
 # Installing Lucy
 
-To install Lucy into your web server, just download the source archive from the releases section of this GitHub page into your server (assuming you're using Linux)
+To install Lucy into your web server, just download the source archive from the releases section of this GitHub page into your server.
+
+## Windows & OS X
+
+1. Download the latest version of Lucy from this [GitHub](https://github.com/ecnepsnai/Lucy/archive/master.zip)
+2. Extract to your html directory
+
+## Linux (CLI)
 
 ```Bash
-$ curl -O https://github.com/ecnepsnai/Lucy/archive/beta-4.tar.gz
-tar xf beta-4.tar.gz
-mv -R beta-4.tar.gz < wherever your HTML files are located >
+$ curl -OL https://github.com/ecnepsnai/Lucy/archive/master.zip
+$ unzip master.zip
 ```
 
 # Database Settings
@@ -18,8 +24,9 @@ Lucy uses the CDA framework, which currently supports either MySQL or SQLite.   
 * INSERT
 * UPDATE
 * DELETE
+* CREATE
 
-As of Beta 4, Lucy no longer dynamically creates or deletes tables, so no structure settings are required.
+As of Beta 4, Lucy no longer dynamically creates or deletes tables after setup so you can safely remove the `CREATE` permission after you've set Lucy up.
 
 # Automated Setup
 
