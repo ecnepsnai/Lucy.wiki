@@ -1,1 +1,1 @@
-**If at any time you need help, you can [contact me](http://ianspence.com/contact)**
+**If at any time you need help, you can [contact me](http://ianspence.com/contact?s=lucy)**
