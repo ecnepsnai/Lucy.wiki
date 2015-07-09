@@ -1,1 +1,1 @@
-**If at any time you need help, you can [contact me](http://ianspence.com/contact?s=lucy)**
+**If you wish to take over the Lucy project please [contact me](http://ianspence.com/contact?s=lucy)**
